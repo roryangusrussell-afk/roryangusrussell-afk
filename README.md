@@ -1,10 +1,16 @@
 # Rory Russell
 
-Commercial growth and operations leader building GTM systems, AI-assisted workflows and practical operator tools.
+I built commercial systems for lean teams - GTM workflows, revenue operations, automations and AI-assisted operating layers. 
 
-I have helped scale Deliveroo Editions from 50 to 200+ restaurants, grew Heura UK revenue 5x with a leaner team, co-founded a foodservice SaaS product, and now run an eight-property short-term rental business in Lisbon grown to £500k+ ARR with two FTE.
+I started in brand and growth roles at AB InBev and Deliveroo, then moved into commercial leadership after my MBA at IESE, leading international expansion and UK sales for a VC-backed food-tech business.
 
-My work sits between commercial judgement and technical execution: finding the valuable operational problem, structuring the data, building a reviewable workflow, and proving that it works in the real operating context.
+More recently, I co-founded a B2B SaaS product for foodservice sales teams, built around restaurant data, CRM workflows and prospecting. We reached MVP and paying pilots, but did not find repeatable product-market fit. Painful, but useful lesson: clever product ≠ scalable business without a repeatable route to customers ready to pay. 
+
+I currently run Santa Catarina Collection, a boutique hospitality business in Lisbon. We grew from 1 to 8 properties in under a year, to €400k+ ARR with 2 FTE using an AI-assisted operating layer I built across guest operations, pricing, owner acquisition, reporting and compliance to handle work that normally needs a much larger team. 
+
+Alongside this I've been assisting Jumpstart, a startup talent marketplace helping to place top 1% candidates into VC-backed startups in the UK. 
+
+I like solving commercial problems where growth depends on better systems. My best work is turning fragmented data, manual processes and unclear GTM motions into repeatable workflows that help small teams move faster and grow revenue.
 
 ## Flagship work
 
