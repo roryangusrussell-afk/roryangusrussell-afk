@@ -10,7 +10,7 @@ Before Lua, I worked in brand and growth at AB InBev and Deliveroo, led internat
 - **Market intelligence.** An agent that tracked competitor launches and advertising and surfaced changes for the growth team to review.
 - **Outbound Machine.** A workspace where agents helped research accounts and prepare outreach for review. I led the rebuild and kept sending off during testing.
 
-I’m putting together a standalone skill for auditing an agent against its job description and actual outputs. It comes from a question I kept running into at Lua. How do you tell whether an agent actually did the job it was given?
+How do you tell whether an agent actually did the job it was given? I built [Agent Audit](https://github.com/roryangusrussell-afk/agent-audit-skill) to check an agent’s outputs against its instructions and test cases. The repo includes a worked example you can try.
 
 ## Other projects
 
